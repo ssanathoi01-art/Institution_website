@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Teacher Registration</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style >
+
+.navbar{
+ /* background: linear-gradient(270deg, #2eb795, #30849b); */
+background-size:800%;
+animation: nav 3s linear alternate infinite;
+}
+
+@keyframes nav{
+
+ 0%   { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+ 
+</style>
+</head>
+<body>
+
+<!-- npx tailwindcss -i input.css -o src/main/webapp/css/style.css --watch -->
+<nav
+		class="justiry-between flex h-[100px] w-full p-4 font-bold  sticky top-0 z-20 text-white flex justify-between items-center bg-gradient-to-r from-[#2eb795] to-[#30849b] max-md:from-[#55ccac] max-md:to-[#073b48] max-md:bg-linear-to-bl
+    navbar
+    ">
+    
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYh6vg2RbyXCSLsu-byli6o7qsV-x72vEaRg&s" class="object-cover h-20 "/>
+    
+    <i class="fa-solid fa-bars text-xl"></i> 
+	</nav>
+<form action="TeacherRegister" class="rounded-lg m-10 p-5 grid place-items-center w-80 bg-pink-200 mx-auto h-50" 
+
+>
+ ID: <br/>
+<input
+type="text" placeholder="ID" required name="teacher_id"  class="pl-2 border focus:border-green-500 focus:outline-none" 
+/><br/> <br/>
+
+ Name:
+<input
+type="text" placeholder="Name" required name="teacher_name"  class="pl-2 border focus:border-green-500 focus:outline-none"
+/><br/><br/>
+
+
+Experience:
+<input
+type="text" placeholder="Experience" required name="teacher_experience" class="pl-2 border focus:border-green-500 focus:outline-none" 
+/><br/><br/>
+
+
+Qualification:
+<input
+type="text" placeholder="Qualification" required name="teacher_qualification" class="pl-2 border focus:border-green-500 focus:outline-none" 
+/><br/><br/>
+
+
+Subject:
+<input
+type="text" placeholder="Subject" required name="teacher_subject" class="pl-2 border focus:border-green-500 focus:outline-none" 
+/><br/><br/>
+
+<input type="submit" value="Submit" class=" p-3 rounded-lg bg-green-300 hover:bg-green-500 hover:text-white"/>
+</form>
+
+
+
+<footer class="bg-gray-900 text-white p-6">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+    
+    <div>
+      <h2 class="font-bold text-lg">ABC School</h2>
+      <p>Empowering students for a brighter future.</p>
+    </div>
+
+    <div>
+      <h2 class="font-bold">Quick Links</h2>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Admissions</a></li>
+        <li><a href="#">Courses</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="font-bold">Contact</h2>
+      <p>📍 Tripura, India</p>
+      <p>📞 +91 9876543210</p>
+      <p>📧 school@email.com</p>
+    </div>
+
+    <div>
+      <h2 class="font-bold">Student</h2>
+      <ul>
+        <li><a href="#">Student Login</a></li>
+        <li><a href="#">Results</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="text-center mt-6 border-t pt-4">
+    © 2026 ABC School. All rights reserved.
+  </div>
+</footer>
+
+
+</body>
+</html>
